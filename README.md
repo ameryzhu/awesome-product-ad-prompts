@@ -190,6 +190,17 @@ Before and after comparison of {{transformation}}, side-by-side layout, clear di
 Professional logo mockup on {{surface/product}}, realistic lighting, commercial presentation, high quality, branding showcase
 ```
 
+### 18. Reference-Preserving Menu Poster
+
+**Best for:** Café window posters, counter displays, and vertical promotions from one authorized product photo (`4:5`).
+
+```text
+Edit the authorized reference photo of {{product}} into a 4:5 {{season}} menu-poster background. Keep the product silhouette, container shape, and printed label as shown. Place the product slightly left of center on {{surface}}. Use soft side light from the upper left and a gentle shadow beneath the product. Keep the right third clean and even for a headline and price to be typeset later. Add no new writing, logos, prices, or objects overlapping the product.
+```
+
+- **Tip:** Preview at phone size and the intended print crop. Compare the label and silhouette with the original before adding the menu text in a layout editor.
+- **Tip:** Supply a sharp, authorized photo with the label facing the camera. Rework the background or use a manual composite if the edit changes any printed details.
+
 ---
 
 ## Platform Aspect Ratio Cheat Sheet
